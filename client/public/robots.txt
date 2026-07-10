@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://steelcrestmabati.co.ke/sitemap.xml
+
+Disallow: /admin
+Disallow: /api

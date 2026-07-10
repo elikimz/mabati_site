@@ -1,0 +1,279 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:is(.dark *));
+
+/* ─── Google Fonts ─────────────────────────────────────────────────────────── */
+/* Loaded via index.html */
+
+/* ─── Brand Tokens ──────────────────────────────────────────────────────────── */
+@theme inline {
+  /* Brand palette */
+  --color-brand-50:  oklch(97% 0.015 50);
+  --color-brand-100: oklch(93% 0.035 50);
+  --color-brand-200: oklch(86% 0.065 50);
+  --color-brand-300: oklch(77% 0.10  50);
+  --color-brand-400: oklch(67% 0.14  50);
+  --color-brand-500: oklch(57% 0.17  50);
+  --color-brand-600: oklch(49% 0.17  50);
+  --color-brand-700: oklch(41% 0.15  50);
+  --color-brand-800: oklch(33% 0.12  50);
+  --color-brand-900: oklch(25% 0.08  50);
+
+  /* Steel accent */
+  --color-steel-50:  oklch(97% 0.005 220);
+  --color-steel-100: oklch(93% 0.012 220);
+  --color-steel-200: oklch(86% 0.022 220);
+  --color-steel-300: oklch(76% 0.035 220);
+  --color-steel-400: oklch(63% 0.055 220);
+  --color-steel-500: oklch(50% 0.07  220);
+  --color-steel-600: oklch(40% 0.065 220);
+  --color-steel-700: oklch(32% 0.05  220);
+  --color-steel-800: oklch(24% 0.035 220);
+  --color-steel-900: oklch(16% 0.02  220);
+
+  /* Semantic */
+  --color-background:       var(--bg);
+  --color-foreground:       var(--fg);
+  --color-card:             var(--card-bg);
+  --color-card-foreground:  var(--card-fg);
+  --color-popover:          var(--popover-bg);
+  --color-popover-foreground: var(--popover-fg);
+  --color-primary:          var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-secondary:        var(--secondary);
+  --color-secondary-foreground: var(--secondary-fg);
+  --color-muted:            var(--muted);
+  --color-muted-foreground: var(--muted-fg);
+  --color-accent:           var(--accent);
+  --color-accent-foreground: var(--accent-fg);
+  --color-destructive:      oklch(55% 0.22 25);
+  --color-destructive-foreground: oklch(98% 0 0);
+  --color-border:           var(--border);
+  --color-input:            var(--input);
+  --color-ring:             var(--ring);
+
+  /* Radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+
+  /* Fonts */
+  --font-sans:    "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Playfair Display", "Georgia", ui-serif, serif;
+  --font-mono:    "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* ─── Light Theme ───────────────────────────────────────────────────────────── */
+:root {
+  color-scheme: light;
+
+  --bg:          oklch(99% 0.003 60);
+  --fg:          oklch(15% 0.02  220);
+
+  --card-bg:     oklch(100% 0 0);
+  --card-fg:     oklch(15% 0.02  220);
+
+  --popover-bg:  oklch(100% 0 0);
+  --popover-fg:  oklch(15% 0.02  220);
+
+  --primary:     oklch(49% 0.17  50);
+  --primary-fg:  oklch(99% 0 0);
+
+  --secondary:   oklch(93% 0.012 220);
+  --secondary-fg: oklch(32% 0.05 220);
+
+  --muted:       oklch(95% 0.008 220);
+  --muted-fg:    oklch(50% 0.04  220);
+
+  --accent:      oklch(93% 0.035 50);
+  --accent-fg:   oklch(41% 0.15  50);
+
+  --border:      oklch(90% 0.012 220);
+  --input:       oklch(90% 0.012 220);
+  --ring:        oklch(49% 0.17  50);
+
+  --sidebar-bg:  oklch(16% 0.02  220);
+  --sidebar-fg:  oklch(92% 0.01  220);
+  --sidebar-border: oklch(24% 0.03 220);
+  --sidebar-accent: oklch(49% 0.17 50);
+  --sidebar-muted: oklch(60% 0.03 220);
+}
+
+/* ─── Dark Theme ────────────────────────────────────────────────────────────── */
+.dark {
+  color-scheme: dark;
+
+  --bg:          oklch(12% 0.015 220);
+  --fg:          oklch(95% 0.008 60);
+
+  --card-bg:     oklch(16% 0.018 220);
+  --card-fg:     oklch(95% 0.008 60);
+
+  --popover-bg:  oklch(16% 0.018 220);
+  --popover-fg:  oklch(95% 0.008 60);
+
+  --primary:     oklch(60% 0.17  50);
+  --primary-fg:  oklch(10% 0.01  220);
+
+  --secondary:   oklch(22% 0.025 220);
+  --secondary-fg: oklch(80% 0.015 220);
+
+  --muted:       oklch(20% 0.02  220);
+  --muted-fg:    oklch(60% 0.03  220);
+
+  --accent:      oklch(22% 0.025 50);
+  --accent-fg:   oklch(70% 0.14  50);
+
+  --border:      oklch(25% 0.025 220);
+  --input:       oklch(25% 0.025 220);
+  --ring:        oklch(60% 0.17  50);
+
+  --sidebar-bg:  oklch(10% 0.012 220);
+  --sidebar-fg:  oklch(92% 0.01  220);
+  --sidebar-border: oklch(20% 0.02 220);
+  --sidebar-accent: oklch(60% 0.17 50);
+  --sidebar-muted: oklch(55% 0.025 220);
+}
+
+/* ─── Base ──────────────────────────────────────────────────────────────────── */
+@layer base {
+  * {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  /* Focus ring */
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  /* Selection */
+  ::selection {
+    background: oklch(49% 0.17 50 / 0.2);
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--muted-fg); }
+}
+
+/* ─── Utilities ─────────────────────────────────────────────────────────────── */
+@layer utilities {
+  /* Container */
+  .container {
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+  }
+
+  @media (min-width: 640px)  { .container { padding-inline: 2rem; } }
+  @media (min-width: 1024px) { .container { padding-inline: 3rem; } }
+
+  /* Flex defaults */
+  .flex { min-width: 0; min-height: 0; }
+
+  /* Text gradient */
+  .text-gradient {
+    background: linear-gradient(135deg, var(--primary) 0%, oklch(67% 0.14 50) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* Section spacing */
+  .section-py { padding-block: 5rem; }
+  @media (min-width: 768px) { .section-py { padding-block: 7rem; } }
+
+  /* Glass card */
+  .glass {
+    background: oklch(100% 0 0 / 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid oklch(100% 0 0 / 0.2);
+  }
+  .dark .glass {
+    background: oklch(16% 0.018 220 / 0.7);
+    border: 1px solid oklch(100% 0 0 / 0.08);
+  }
+
+  /* Prose - typography styles applied directly via class names */
+
+  /* Animate fade-up */
+  .animate-fade-up {
+    animation: fadeUp 0.6s cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.4s cubic-bezier(0.23, 1, 0.32, 1) both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+  }
+
+  /* Stagger delays */
+  .delay-100 { animation-delay: 100ms; }
+  .delay-200 { animation-delay: 200ms; }
+  .delay-300 { animation-delay: 300ms; }
+  .delay-400 { animation-delay: 400ms; }
+  .delay-500 { animation-delay: 500ms; }
+
+  /* Hover lift */
+  .hover-lift {
+    transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1),
+                box-shadow 200ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px oklch(0% 0 0 / 0.12);
+  }
+
+  /* Button active press */
+  button:active, [role="button"]:active {
+    transform: scale(0.97);
+    transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+  }
+}
+
+/* ─── Sidebar overrides ─────────────────────────────────────────────────────── */
+[data-sidebar="sidebar"] {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+}
+[data-sidebar="menu-button"] {
+  color: var(--sidebar-fg) !important;
+}
+[data-sidebar="menu-button"]:hover,
+[data-sidebar="menu-button"][data-active="true"] {
+  background: oklch(100% 0 0 / 0.08) !important;
+  color: oklch(100% 0 0) !important;
+}
